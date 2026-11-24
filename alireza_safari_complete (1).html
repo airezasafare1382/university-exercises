@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="صفحه معرفی شخصی، تحصیلی، برنامه کلاسی و وضعیت شغلی علیرضا صفری">
+  <title>صفحه شخصی علیرضا صفری</title>
+  <style>
+    :root{
+      --navy:#17324d;--blue:#246b9e;--blue2:#3688bb;--gold:#e6b45c;
+      --bg:#f1f6fa;--card:#fff;--text:#243447;--muted:#65798a;--line:#dce7ef;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.9}
+    .hero{background:linear-gradient(125deg,var(--navy),var(--blue));color:#fff;padding:46px 18px 38px;text-align:center}
+    .avatar{width:76px;height:76px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;
+      background:#ffffff20;border:2px solid #ffffff80;font-size:30px}
+    .hero h1{font-size:2rem;margin:0}
+    .hero p{margin:7px 0 0;color:#e5f1fa}
+    nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:10px 12px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+    nav a{color:var(--navy);text-decoration:none;padding:6px 12px;border-radius:20px;font-size:.9rem}
+    nav a:hover{background:#eaf3f9}
+    main{max-width:980px;margin:26px auto;padding:0 16px}
+    .intro{background:#e8f2f9;border:1px solid #d5e6f2;border-radius:14px;padding:16px 18px;margin-bottom:18px}
+    .intro p{margin:0}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:23px;margin:18px 0;box-shadow:0 7px 22px #17324d0d}
+    h2{font-size:1.25rem;color:var(--blue);margin:0 0 16px;padding-right:12px;border-right:4px solid var(--gold)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+    .item{background:#f1f6fa;border:1px solid #e5edf3;border-radius:11px;padding:13px 15px;min-height:78px}
+    .item strong{display:block;color:var(--muted);font-size:.84rem;font-weight:normal;margin-bottom:4px}
+    .item span{font-weight:bold}
+    .course-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;list-style:none;padding:0;margin:0}
+    .course-list li{background:#f1f6fa;border:1px solid #e5edf3;border-radius:10px;padding:11px 13px}
+    .course-list li::before{content:"✓";color:#23845a;font-weight:bold;margin-left:8px}
+    .table-wrap{overflow-x:auto;border-radius:10px}
+    table{width:100%;min-width:590px;border-collapse:collapse}
+    th,td{border:1px solid var(--line);padding:12px 10px;text-align:center}
+    th{background:#e8f2f9;color:var(--navy)}
+    tbody tr:nth-child(even) td{background:#f8fbfd}
+    .note{color:var(--muted);font-size:.84rem;margin:12px 0 0}
+    .github{display:inline-block;color:var(--blue);text-decoration:none;direction:ltr}
+    footer{text-align:center;padding:22px 12px;color:var(--muted);font-size:.88rem}
+    .top-link{display:inline-block;margin-top:8px;color:var(--blue);text-decoration:none}
+    @media(max-width:600px){.hero{padding:34px 14px}.hero h1{font-size:1.65rem}.card{padding:17px}.intro{padding:13px}}
+    @media print{nav,.top-link{display:none}.hero{background:#fff;color:#111;border-bottom:2px solid #333}.hero p{color:#333}body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="avatar" aria-hidden="true">ع</div>
+    <h1>علیرضا صفری</h1>
+    <p>دانشجوی مهندسی کامپیوتر | دانشگاه آزاد اسلامی واحد بیرجند</p>
+  </header>
+
+  <nav aria-label="فهرست صفحه">
+    <a href="#personal">مشخصات شخصی</a>
+    <a href="#education">اطلاعات تحصیلی</a>
+    <a href="#courses">دروس</a>
+    <a href="#schedule">برنامه کلاسی</a>
+    <a href="#career">وضعیت شغلی</a>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <p>به صفحه معرفی من خوش آمدید. در این صفحه اطلاعات شخصی، مشخصات تحصیلی، درس‌های این ترم، برنامه کلاسی و وضعیت شغلی من قرار گرفته است.</p>
+    </section>
+
+    <section class="card" id="personal">
+      <h2>۱. مشخصات شخصی</h2>
+      <div class="grid">
+        <div class="item"><strong>نام و نام خانوادگی</strong><span>علیرضا صفری</span></div>
+        <div class="item"><strong>سن</strong><span>۲۳ سال</span></div>
+        <div class="item"><strong>شهر محل سکونت</strong><span>بیرجند</span></div>
+        <div class="item"><strong>علاقه‌مندی</strong><span>ورزش‌های رزمی</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="education">
+      <h2>۲. اطلاعات تحصیلی</h2>
+      <div class="grid">
+        <div class="item"><strong>نام دانشگاه</strong><span>دانشگاه آزاد اسلامی واحد بیرجند</span></div>
+        <div class="item"><strong>رشته تحصیلی</strong><span>مهندسی کامپیوتر</span></div>
+        <div class="item"><strong>مقطع / ترم</strong><span>ترم هشتم</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="courses">
+      <h2>۳. درس‌های این ترم</h2>
+      <ul class="course-list">
+        <li>مهندسی اینترنت</li>
+        <li>هوش مصنوعی</li>
+        <li>طراحی کامپایلر</li>
+        <li>تحلیل و طراحی سیستم</li>
+        <li>آزمایشگاه</li>
+      </ul>
+    </section>
+
+    <section class="card" id="schedule">
+      <h2>۴. جدول برنامه کلاسی</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ردیف</th><th>روز</th><th>ساعت</th><th>نام درس</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>۱</td><td>شنبه</td><td>۱۰:۰۰ تا ۱۲:۰۰</td><td>مهندسی اینترنت</td></tr>
+            <tr><td>۲</td><td>دوشنبه</td><td>۱۰:۰۰ تا ۱۱:۰۰</td><td>هوش مصنوعی</td></tr>
+            <tr><td>۳</td><td>چهارشنبه</td><td>۱۰:۰۰ تا ۱۱:۰۰</td><td>طراحی کامپایلر</td></tr>
+            <tr><td>۴</td><td>پنجشنبه</td><td>۱۰:۰۰ تا ۱۱:۰۰</td><td>تحلیل و طراحی سیستم</td></tr>
+            <tr><td>۵</td><td>پنجشنبه</td><td>۱۱:۰۰ تا ۱۲:۰۰</td><td>آزمایشگاه</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">روزهای کلاس و بازهٔ ۱۰ تا ۱۲ بر اساس اطلاعات اعلام‌شده تنظیم شده‌اند. ساعت درس‌های یک‌ساعته به‌صورت پیشنهادی درج شده است؛ در صورت متفاوت بودن برنامه واقعی، باید اصلاح شود.</p>
+    </section>
+
+    <section class="card" id="career">
+      <h2>۵. اطلاعات شغلی</h2>
+      <div class="grid">
+        <div class="item"><strong>وضعیت فعلی</strong><span>دانشجو</span></div>
+        <div class="item"><strong>شغل</strong><span>در حال حاضر شغل دیگری ندارم</span></div>
+        <div class="item"><strong>محل کار</strong><span>ندارم</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>صفحه معرفی شخصی و تحصیلی علیرضا صفری</div>
+    <a class="top-link" href="#top">بازگشت به بالای صفحه ↑</a>
+  </footer>
+</body>
+</html>
