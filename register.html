@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ثبت‌نام دانشجو | آینده‌سازان</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">آ</span><span>دانشگاه آینده‌سازان</span></a><nav><a href="index.html">صفحه اصلی</a><a class="active" href="register.html">ثبت‌نام</a><a href="profile.html">درباره من</a></nav></header>
+<main class="form-page">
+  <div class="form-intro"><span class="eyebrow">پذیرش دانشجوی جدید</span><h1>فرم ثبت‌نام</h1><p>اطلاعات خود را با دقت وارد کنید. فیلدهای ستاره‌دار ضروری هستند.</p></div>
+  <form class="registration-form" action="#" method="post" enctype="multipart/form-data">
+    <div class="form-grid">
+      <label>نام و نام خانوادگی <b>*</b><input type="text" name="fullname" placeholder="مثلاً علیرضا صفری" required></label>
+      <label>کد ملی <b>*</b><input type="text" name="national-id" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="۱۰ رقم کد ملی" required></label>
+      <label>شماره تلفن <b>*</b><input type="tel" name="phone" placeholder="0912xxxxxxx" required></label>
+      <label>تاریخ تولد <b>*</b><input type="date" name="birthdate" required></label>
+      <label>رشته مورد علاقه <b>*</b><select name="field" required><option value="">یک رشته انتخاب کنید</option><option>مهندسی کامپیوتر</option><option>مهندسی برق</option><option>مهندسی مکانیک</option><option>مدیریت</option><option>حسابداری</option><option>سایر</option></select></label>
+      <fieldset><legend>جنسیت <b>*</b></legend><div class="radio-row"><label><input type="radio" name="gender" value="مرد" required> مرد</label><label><input type="radio" name="gender" value="زن"> زن</label></div></fieldset>
+      <label class="upload-label">آپلود مدرک دیپلم <b>*</b><input type="file" name="diploma" accept=".pdf,.jpg,.jpeg,.png" required><small>فرمت‌های مجاز: PDF، JPG و PNG</small></label>
+    </div>
+    <label class="consent"><input type="checkbox" required> صحت اطلاعات واردشده را تأیید می‌کنم.</label>
+    <button class="btn submit-btn" type="submit">ارسال فرم ثبت‌نام <span>←</span></button>
+    <p class="form-hint">توجه: این نسخه نمایشی و آموزشی است؛ اطلاعات فرم در سرور ذخیره نمی‌شود.</p>
+  </form>
+</main>
+<footer><span>© دانشگاه آینده‌سازان</span><a href="index.html">بازگشت به صفحه اصلی</a></footer>
+</body></html>
