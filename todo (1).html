@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فهرست کارها</title>
+<style>
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  text-align: center;
+  background: #f2f2f2;
+  padding: 30px;
+}
+.container {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  border-radius: 10px;
+}
+input {
+  padding: 10px;
+  width: 65%;
+  box-sizing: border-box;
+}
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+li {
+  list-style: none;
+  background: #eee;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+li span {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>فهرست کارها</h2>
+  <input type="text" id="task" placeholder="کار خود را بنویسید">
+  <button onclick="addTask()">+</button>
+  <ul id="list"></ul>
+</div>
+
+<script>
+function addTask() {
+  const input = document.getElementById("task");
+  const value = input.value.trim();
+
+  if (value === "") {
+    alert("لطفاً یک کار وارد کنید");
+    return;
+  }
+
+  const li = document.createElement("li");
+  const span = document.createElement("span");
+  span.textContent = value;
+
+  span.onclick = function () {
+    span.classList.toggle("done");
+  };
+
+  const del = document.createElement("button");
+  del.textContent = "حذف";
+  del.onclick = function () {
+    li.remove();
+  };
+
+  li.appendChild(span);
+  li.appendChild(del);
+  document.getElementById("list").appendChild(li);
+  input.value = "";
+  input.focus();
+}
+</script>
+</body>
+</html>
